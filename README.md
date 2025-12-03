@@ -1,1 +1,1 @@
-# STRATAI
+# StratAI
